@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:miuix="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/record_view_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="40.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="40.0dp" android:layout_marginBottom="20.0dp" android:layout_above="@id/recoder_total">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/id1" android:background="@drawable/rectangle_note" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ScrollView android:id="@id/record_view_sv" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:gravity="top" android:id="@id/tv_recording_note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="28.0dp" android:layout_marginRight="20.0dp" android:text="@string/voice_print_note_environment" android:alpha="0.6" />
+                    <TextView android:textAppearance="@style/recording_summary" android:gravity="top" android:id="@id/text_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="22.0dp" android:layout_marginRight="20.0dp" />
+                </LinearLayout>
+            </ScrollView>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/wave1" android:layout_width="wrap_content" android:layout_height="56.0dp">
+                <com.miui.misound.view.MyWaveView android:id="@id/waveView2" android:layout_width="290.90625dp" android:layout_height="56.0dp" miuix:layout_constraintBottom_toBottomOf="parent" miuix:layout_constraintEnd_toEndOf="parent" miuix:layout_constraintStart_toStartOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@id/recoder_total" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp" android:layout_above="@id/recorder_status_text" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/recorder_button" android:background="@drawable/recorder" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:id="@id/recorder_status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dp" android:text="@string/voice_print_press" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:importantForAccessibility="no" android:lineHeight="19.0sp" />
+    <FrameLayout android:layout_gravity="center" android:id="@id/finish_total" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dp" android:layout_above="@id/recorder_status_text" android:layout_centerHorizontal="true">
+        <Button android:id="@id/finish_button" android:background="@drawable/finish" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</RelativeLayout>

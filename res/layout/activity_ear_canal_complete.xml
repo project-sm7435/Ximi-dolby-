@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="@dimen/view_margin_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/v_ear_scan_effect_layout">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="15.0sp" android:id="@id/v_effect_description_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_marginHorizontal="28.0dp" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/v_effect_description_text" android:layout_marginHorizontal="24.0dp">
+                <TextView android:textSize="13.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="34.0dp" android:text="@string/ear_scan_left_ear" android:layout_marginHorizontal="4.0dp" />
+                <com.miui.misound.soundid.view.EarScanCurveTableView android:id="@id/iv_ear_scan_curve_left" android:layout_width="match_parent" android:layout_height="190.0dp" android:src="@drawable/sound_id_view_example" />
+                <TextView android:textSize="13.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="@string/ear_scan_right_ear" android:layout_marginHorizontal="4.0dp" />
+                <com.miui.misound.soundid.view.EarScanCurveTableView android:id="@id/iv_ear_scan_curve_right" android:layout_width="match_parent" android:layout_height="190.0dp" android:src="@drawable/sound_id_view_example" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="0.0dp">
+                        <View android:layout_gravity="center" android:background="@drawable/bg_ear_scan_curve_note_effect_off_circle" android:layout_width="@dimen/ear_scan_curve_note_circle_radius" android:layout_height="@dimen/ear_scan_curve_note_circle_radius" android:layout_marginHorizontal="6.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ear_scan_effect_off_icon_text" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="62.0dp">
+                        <View android:layout_gravity="center" android:background="@drawable/bg_ear_scan_curve_note_effect_on_circle" android:layout_width="@dimen/ear_scan_curve_note_circle_radius" android:layout_height="@dimen/ear_scan_curve_note_circle_radius" android:layout_marginHorizontal="6.0dp" />
+                        <TextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ear_scan_effect_on_icon_text" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </miuix.core.widget.NestedScrollView>
+    <LinearLayout android:id="@id/v_ear_scan_effect_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_above="@id/v_re_ear_scan_btn">
+        <com.miui.misound.soundid.view.EarScanEffectView android:id="@id/v_ear_scan_effect_off" android:background="@drawable/bg_ear_scan_effect_change_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:onClick="onClick" android:layout_marginStart="12.0dp" android:layout_marginEnd="2.0dp" app:effectState="@string/ear_scan_effect_to_use" app:effectStateColor="@color/colorGeqGainText" app:title="@string/ear_scan_effect_off_button_text" />
+        <com.miui.misound.soundid.view.EarScanEffectView android:id="@id/v_ear_scan_effect_on" android:background="@drawable/bg_ear_scan_effect_change_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:onClick="onClick" android:layout_marginStart="2.0dp" android:layout_marginEnd="12.0dp" app:effectState="@string/ear_scan_effect_to_use" app:effectStateColor="@color/colorGeqGainText" app:title="@string/ear_scan_effect_on_button_text" />
+    </LinearLayout>
+    <Button android:id="@id/v_re_ear_scan_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="44.0dp" android:text="@string/ear_scan_re_scan_button_text" android:layout_alignParentBottom="true" android:onClick="onClick" android:layout_alignParentEnd="true" android:layout_marginHorizontal="28.0dp" style="@style/Widget.Button.Warning" />
+</RelativeLayout>

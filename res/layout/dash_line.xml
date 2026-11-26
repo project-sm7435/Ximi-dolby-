@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="10.899994sp" android:textColor="@color/frequency_tip_color" android:id="@id/low_pitch_r" android:paddingRight="10.899994dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/low_pitch" android:layout_alignParentLeft="true" android:paddingEnd="10.899994dp" android:layout_alignParentStart="true" />
+    <View android:background="@drawable/line_shape" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/high_pitch_r" android:layout_toRightOf="@id/low_pitch_r" android:layout_alignTop="@id/low_pitch_r" android:layout_alignBottom="@id/low_pitch_r" android:layout_centerVertical="true" android:layout_toStartOf="@id/high_pitch_r" android:layout_toEndOf="@id/low_pitch_r" />
+    <TextView android:textSize="10.899994sp" android:textColor="@color/frequency_tip_color" android:id="@id/high_pitch_r" android:paddingLeft="10.899994dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/high_pitch" android:layout_alignParentRight="true" android:paddingStart="10.899994dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

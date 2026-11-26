@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/dirac_eq_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="locale"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="100.0">
+        <include android:id="@id/title_view" layout="@layout/equalizer_title_bar" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="127.0">
+        <TextView android:textStyle="bold" android:ellipsize="end" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/effect_type" android:background="@drawable/eq_config_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:textAlignment="viewStart" android:paddingStart="@dimen/effect_type_paddingstart" android:paddingEnd="@dimen/effect_type_paddingend" android:layout_marginStart="@dimen/effect_type_margin" android:layout_marginEnd="@dimen/effect_type_margin" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="193.0">
+        <view android:layout_gravity="center_vertical" android:id="@id/surface" android:background="@drawable/setting_eq_curve_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="11.0dp" android:layout_marginEnd="11.0dp" class="com.miui.misound.EqualizerView"
+          xmlns:miui="http://schemas.android.com/apk/res/com.android.settings" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/layout_seekbars" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="509.0" android:paddingStart="@dimen/eq_first_seekbar_padding_left" android:paddingEnd="@dimen/eq_first_seekbar_padding_right">
+        <view android:id="@id/progress_eq0" android:layout_weight="1.0" class="com.miui.misound.view.VerticalSeekBar" style="@style/Widget.SeekBar.Equalizer" />
+        <view android:id="@id/progress_eq1" android:layout_weight="1.0" class="com.miui.misound.view.VerticalSeekBar" style="@style/Widget.SeekBar.Equalizer" />
+        <view android:id="@id/progress_eq2" android:layout_weight="1.0" class="com.miui.misound.view.VerticalSeekBar" style="@style/Widget.SeekBar.Equalizer" />
+        <view android:id="@id/progress_eq3" android:layout_weight="1.0" class="com.miui.misound.view.VerticalSeekBar" style="@style/Widget.SeekBar.Equalizer" />
+        <view android:id="@id/progress_eq4" android:layout_weight="1.0" class="com.miui.misound.view.VerticalSeekBar" style="@style/Widget.SeekBar.Equalizer" />
+        <view android:id="@id/progress_eq5" android:layout_weight="1.0" class="com.miui.misound.view.VerticalSeekBar" style="@style/Widget.SeekBar.Equalizer" />
+        <view android:id="@id/progress_eq6" android:layout_weight="1.0" class="com.miui.misound.view.VerticalSeekBar" style="@style/Widget.SeekBar.Equalizer" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="71.0" />
+</LinearLayout>

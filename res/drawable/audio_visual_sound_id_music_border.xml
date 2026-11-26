@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/sound_id_music_selection_around_color" />
+    <corners android:radius="17.0dp" />
+    <stroke android:width="2.9099731dp" android:color="@color/sound_id_music_selection_selected_around_color" />
+    <padding android:left="@dimen/sound_id_music_selection_height" android:top="@dimen/sound_id_music_selection_height" android:right="@dimen/sound_id_music_selection_height" android:bottom="@dimen/sound_id_music_selection_height" />
+</shape>

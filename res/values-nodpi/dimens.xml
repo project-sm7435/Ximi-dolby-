@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="eq_first_seekbar_padding_left">55.72998dp</dimen>
+    <dimen name="music_grid_preference_padding_horizon">23.269989dp</dimen>
+    <dimen name="music_headset_key_down_margin_top">335.0dp</dimen>
+    <dimen name="music_headset_key_up_margin_top">240.0dp</dimen>
+    <dimen name="spectrum_view_height">120.72998dp</dimen>
+    <dimen name="transmission_btn_margin_bottom">29.099976dp</dimen>
+    <dimen name="transmission_btn_margin_left">21.819977dp</dimen>
+    <dimen name="transmission_relative_btn_width">156.35999dp</dimen>
+    <dimen name="wireless_transmission_display_image_margin_top">88.0dp</dimen>
+    <dimen name="wireless_transmission_prompt_text_margin_top">10.899994dp</dimen>
+    <dimen name="wireless_transmission_select_device_btn_height">50.899994dp</dimen>
+    <dimen name="wireless_transmission_select_device_btn_width">334.54688dp</dimen>
+</resources>

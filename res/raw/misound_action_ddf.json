@@ -1,0 +1,124 @@
+{
+  "type" : "urn:aiot-spec-v3:com.mi.phones:device:phones:0:1.0",
+  "description": "phone ddf",
+  "protocol-version":"3.0",
+  "class": "MiPhone",
+  "dynamic": 0,
+  "ddfid": 8060930,
+  "modules":[
+    {
+      "iid":1,
+      "type":"urn:aiot-spec-v3:com.mi.phones:module:[com.miui.misound]:0:1.0",
+      "description":"MiSound module",
+      "name" : "com.miui.misound",
+      "services":[
+        {
+          "iid": 1,
+          "type": "urn:aiot-spec-v3:com.mi.phones:[com.miui.misound/soundSetting]:0:1.0",
+          "description": "setting audio effect",
+          "name": "soundSetting",
+          "actions": [
+            {
+              "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.misound/soundSetting/audio_effect_select]:0:1.0",
+              "description": "选择音效",
+              "in": [
+                {
+                  "format": "string",
+                  "name": "effect_type",
+                  "description": "select different audio effect"
+                }
+              ],
+              "out": [
+                {
+                  "name": "status",
+                  "format": "int32",
+                  "description": "执行状态",
+                  "value-list": [
+                    {
+                      "value": 0,
+                      "description": "执行成功"
+                    },
+                    {
+                      "value": -1,
+                      "description": "执行失败"
+                    },
+                    {
+                      "value": -2,
+                      "description": "传入参数无效"
+                    },
+                    {
+                      "value": -11,
+                      "description": "不支持"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.misound/soundSetting/spatial_audio_control]:0:1.0",
+              "description": "沉浸声开关",
+              "in": [
+                {
+                  "format": "string",
+                  "name": "enable",
+                  "description": "Open or close Spatial audio"
+                }
+              ],
+              "out": [
+                {
+                  "name": "status",
+                  "format": "int32",
+                  "description": "执行状态",
+                  "value-list": [
+                    {
+                      "value": 0,
+                      "description": "执行成功"
+                    },
+                    {
+                      "value": -1,
+                      "description": "执行失败"
+                    },
+                    {
+                      "value": -2,
+                      "description": "传入参数无效"
+                    },
+                    {
+                      "value": -11,
+                      "description": "不支持"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "urn:aiot-spec-v3:com.mi.phones:action:[com.miui.misound/soundSetting/jump_sound_effects_settings]:0:1.0",
+              "description": "跳转到音质音效设置页",
+              "in": [],
+              "out": [
+                {
+                  "name": "status",
+                  "format": "int32",
+                  "description": "跳转状态",
+                  "value-list": [
+                    {
+                      "value": 0,
+                      "description": "跳转成功"
+                    },
+                    {
+                      "value": -1,
+                      "description": "跳转失败"
+                    },
+                    {
+                      "value": -10,
+                      "description": "跳转失败，已处于当前页面，无需跳转"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

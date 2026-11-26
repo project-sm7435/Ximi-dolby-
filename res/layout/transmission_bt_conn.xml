@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.springback.view.SpringBackLayout android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/sbl_scroll_conn"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.core.widget.NestedScrollView android:id="@id/sbl_scroll_conn" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <fragment android:name="com.miui.misound.transaudioient.WirelessTransmissionSettings" android:id="@id/wireless_transmission_fragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <com.miui.misound.mihearingassist.view.MiSpectrumView android:id="@id/spectrum_view" android:layout_width="match_parent" android:layout_height="@dimen/spectrum_view_height" android:layout_marginTop="@dimen/spectrum_view_margin_top" />
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/transmission_btn_margin_bottom" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+                <Button android:id="@id/bt_stop_transmission" android:layout_width="@dimen/transmission_relative_btn_width" android:layout_height="@dimen/wireless_transmission_select_device_btn_height" android:text="@string/sound_transmission_end" style="@style/Widget.Button.Inline" />
+                <Button android:id="@id/bt_pause_transmission" android:visibility="gone" android:layout_width="@dimen/transmission_relative_btn_width" android:layout_height="@dimen/wireless_transmission_select_device_btn_height" android:text="@string/sound_transmission_stop" android:layout_marginStart="@dimen/transmission_btn_margin_left" android:layout_toEndOf="@id/bt_stop_transmission" style="@style/Widget.Button.Warning" />
+                <Button android:id="@id/bt_continue_transmission" android:visibility="gone" android:layout_width="@dimen/transmission_relative_btn_width" android:layout_height="@dimen/wireless_transmission_select_device_btn_height" android:text="@string/sound_transmission_continue" android:layout_marginStart="@dimen/transmission_btn_margin_left" android:layout_toEndOf="@id/bt_stop_transmission" style="@style/Widget.Button.Warning" />
+                <Button android:id="@id/bt_start_transmission" android:layout_width="@dimen/transmission_relative_btn_width" android:layout_height="@dimen/wireless_transmission_select_device_btn_height" android:text="@string/sound_transmission_start" android:layout_marginStart="@dimen/transmission_btn_margin_left" android:layout_toEndOf="@id/bt_stop_transmission" style="@style/Widget.Button.Warning" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </miuix.core.widget.NestedScrollView>
+</miuix.springback.view.SpringBackLayout>

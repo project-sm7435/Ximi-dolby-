@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="@dimen/view_margin_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/bottom_btn" android:padding="@dimen/gridview_padding_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="@dimen/button_margin_bottom" android:text="@string/music_add_my_sound" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_marginStart="@dimen/button_margin_left_right" android:layout_marginEnd="@dimen/button_margin_left_right" style="@style/Widget.Button.Warning" />
+    <FrameLayout android:id="@id/prefs_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/bottom_btn" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:smoothScrollbar="false" />
+</RelativeLayout>

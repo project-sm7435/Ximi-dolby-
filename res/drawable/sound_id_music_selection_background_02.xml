@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="17.0dp" />
+    <padding android:left="@dimen/sound_id_music_selection_height" android:top="@dimen/sound_id_music_selection_height" android:right="@dimen/sound_id_music_selection_height" android:bottom="@dimen/sound_id_music_selection_height" />
+    <gradient android:startColor="@color/sound_id_music_bg_start_color_02" android:endColor="@color/sound_id_music_bg_end_color_02" android:useLevel="true" android:angle="135.0" />
+</shape>

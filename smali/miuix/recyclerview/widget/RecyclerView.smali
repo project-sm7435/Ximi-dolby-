@@ -1,0 +1,181 @@
+.class public Lmiuix/recyclerview/widget/RecyclerView;
+.super Landroidx/recyclerview/widget/SpringRecyclerView;
+.source "SourceFile"
+
+
+# static fields
+.field private static final MIN_FLING_VELOCITY:I = 0x12c
+
+
+# instance fields
+.field private final mGetSpeedForDynamicRefreshRate:Ln1/a;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, p1, v0}, Lmiuix/recyclerview/widget/RecyclerView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 1
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/util/AttributeSet;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    .line 2
+    sget v0, Landroidx/recyclerview/R$attr;->recyclerViewStyle:I
+
+    invoke-direct {p0, p1, p2, v0}, Lmiuix/recyclerview/widget/RecyclerView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 0
+
+    .line 3
+    invoke-direct {p0, p1, p2, p3}, Landroidx/recyclerview/widget/SpringRecyclerView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 4
+    new-instance p1, Lmiuix/recyclerview/widget/a;
+
+    invoke-direct {p1}, Lmiuix/recyclerview/widget/a;-><init>()V
+
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
+
+    .line 5
+    new-instance p1, Ln1/a;
+
+    invoke-direct {p1, p0}, Ln1/a;-><init>(Lmiuix/recyclerview/widget/RecyclerView;)V
+
+    iput-object p1, p0, Lmiuix/recyclerview/widget/RecyclerView;->mGetSpeedForDynamicRefreshRate:Ln1/a;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/recyclerview/widget/RecyclerView;->mGetSpeedForDynamicRefreshRate:Ln1/a;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p1}, Ln1/a;->i(Landroid/view/MotionEvent;)V
+
+    :cond_0
+    invoke-super {p0, p1}, Landroid/view/ViewGroup;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public fling(II)Z
+    .locals 3
+
+    invoke-static {p1}, Ljava/lang/Math;->abs(I)I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const/16 v2, 0x12c
+
+    if-ge v0, v2, :cond_0
+
+    move p1, v1
+
+    :cond_0
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    move-result v0
+
+    if-ge v0, v2, :cond_1
+
+    move p2, v1
+
+    :cond_1
+    if-nez p1, :cond_2
+
+    if-nez p2, :cond_2
+
+    return v1
+
+    :cond_2
+    invoke-super {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->fling(II)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method protected onFocusChanged(ZILandroid/graphics/Rect;)V
+    .locals 0
+    .param p3    # Landroid/graphics/Rect;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1, p2, p3}, Landroid/view/ViewGroup;->onFocusChanged(ZILandroid/graphics/Rect;)V
+
+    iget-object p0, p0, Lmiuix/recyclerview/widget/RecyclerView;->mGetSpeedForDynamicRefreshRate:Ln1/a;
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p0, p1}, Ln1/a;->f(Z)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public onScrollStateChanged(I)V
+    .locals 1
+
+    invoke-super {p0, p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->onScrollStateChanged(I)V
+
+    iget-object v0, p0, Lmiuix/recyclerview/widget/RecyclerView;->mGetSpeedForDynamicRefreshRate:Ln1/a;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p0, p1}, Ln1/a;->g(Lmiuix/recyclerview/widget/RecyclerView;I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public onScrolled(II)V
+    .locals 3
+
+    iget-object v0, p0, Lmiuix/recyclerview/widget/RecyclerView;->mGetSpeedForDynamicRefreshRate:Ln1/a;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/SpringRecyclerView;->getDragFlingVelocityX()I
+
+    move-result v1
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/SpringRecyclerView;->getDragFlingVelocityY()I
+
+    move-result v2
+
+    invoke-virtual {v0, p1, p2, v1, v2}, Ln1/a;->b(IIII)V
+
+    :cond_0
+    invoke-super {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->onScrolled(II)V
+
+    return-void
+.end method

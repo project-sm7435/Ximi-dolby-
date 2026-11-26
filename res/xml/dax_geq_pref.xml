@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.preference.PreferenceCategory android:title="@string/dolby_dax_geq_select_title" android:key="geq_setting">
+        <com.miui.misound.view.GeqSelectPreference android:key="dax_geq_selector" />
+    </miuix.preference.PreferenceCategory>
+    <miuix.preference.PreferenceCategory android:title="@string/equalizer" android:key="effect_setting">
+        <com.miui.misound.view.GeqPreference android:key="dax_geq_view" />
+    </miuix.preference.PreferenceCategory>
+</PreferenceScreen>

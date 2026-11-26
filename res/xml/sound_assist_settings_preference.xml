@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
+    <androidx.preference.CheckBoxPreference android:persistent="false" android:title="@string/sound_assist_key_title" android:key="sound_assist_key" android:summary="@string/sound_assist_key_summary" />
+    <androidx.preference.CheckBoxPreference android:persistent="false" android:title="@string/multi_music_coexistence_title" android:key="multi_music_coexistence" android:summary="@string/multi_music_coexistence_summary" />
+    <androidx.preference.CheckBoxPreference android:persistent="false" android:title="@string/ringtone_output_device_title" android:key="ringtone_output_device" android:summary="@string/ringtone_output_device_summary" />
+    <androidx.preference.Preference android:title="@string/sound_transmission_title" android:key="wireless_transmission_key" android:summary="@string/wireless_transmission_definition">
+        <intent android:targetPackage="com.miui.misound" android:targetClass="com.miui.misound.transaudioient.WirelessTransmissionActivity" />
+    </androidx.preference.Preference>
+</androidx.preference.PreferenceScreen>

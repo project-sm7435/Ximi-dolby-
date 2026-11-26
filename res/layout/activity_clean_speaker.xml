@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="@dimen/view_margin_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.core.widget.NestedScrollView android:id="@id/v_scroll_view" android:layout_width="0.0dp" android:layout_height="0.0dp" android:fillViewport="true" app:layout_constraintBottom_toTopOf="@id/v_start_clean" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp">
+            <miuix.miuixbasewidget.widget.MessageView android:textSize="14.0sp" android:id="@id/v_clean_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/clean_speaker_tips" style="@style/Widget.MessageView.Guide.DayNight" />
+            <ImageView android:id="@id/v_shake_image" android:layout_width="wrap_content" android:layout_height="310.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/ic_clean_speaker" android:scaleType="centerInside" />
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:id="@id/v_auto_clean_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="17.0dp" android:text="@string/clean_speaker_auto_clean" />
+            <TextView android:textSize="14.0sp" android:gravity="center" android:id="@id/v_auto_clean_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/clean_speaker_intro" android:alpha="0.6" />
+        </LinearLayout>
+    </miuix.core.widget.NestedScrollView>
+    <Button android:id="@id/v_start_clean" android:layout_width="336.0dp" android:layout_height="wrap_content" android:layout_marginBottom="36.0dp" android:text="@string/clean_speaker_start_clean" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/Widget.Button.Primary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

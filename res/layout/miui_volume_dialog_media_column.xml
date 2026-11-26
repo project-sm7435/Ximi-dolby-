@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingBottom="15.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.misound.playervolume.MiuiVolumeSeekBar android:id="@id/volume_column_slider" android:layout_width="@dimen/miui_volume_column_width_expanded" android:layout_height="@dimen/miui_volume_column_height_expanded" android:layout_marginStart="@dimen/miui_volume_column_margin_horizontal_end_expanded" android:layout_marginEnd="@dimen/miui_volume_column_margin_horizontal_end_expanded" style="@style/Widget.SeekBar.MiuiVolume" />
+    <FrameLayout android:layout_gravity="center|bottom" android:layout_width="@dimen/miui_volume_column_width_expanded" android:layout_height="@dimen/miui_volume_column_width_expanded">
+        <ImageView android:layout_gravity="center" android:id="@id/volume_column_icon" android:layout_width="@dimen/miui_volume_column_width_expanded" android:layout_height="@dimen/miui_volume_column_width_expanded" android:scaleType="center" app:tint="@color/dnd_ringer_select_icon_collapse_color" />
+    </FrameLayout>
+</FrameLayout>

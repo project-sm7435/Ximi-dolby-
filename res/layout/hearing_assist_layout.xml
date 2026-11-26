@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.springback.view.SpringBackLayout android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/sbl_scroll_conn"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.core.widget.NestedScrollView android:id="@id/sbl_scroll_conn" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <fragment android:name="com.miui.misound.mihearingassist.MiHearingAssistSettings" android:id="@id/mi_hearing_assist_fragment" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/hearing_assist_fragment_margin_top" />
+            <TextView android:textSize="@dimen/hearing_assist_tips_text_size" android:textColor="@color/hearing_assist_message_tips_color" android:id="@id/tips_text_view" android:paddingTop="@dimen/hearing_assist_tips_text_view_padding_top" android:paddingBottom="@dimen/hearing_assist_tips_text_view_padding_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/hearing_assist_tips_text_view_margin_top" android:layout_centerHorizontal="true" android:paddingStart="@dimen/hearing_assist_tips_text_view_padding_start" android:paddingEnd="@dimen/hearing_assist_tips_text_view_padding_start" />
+            <com.miui.misound.mihearingassist.view.MiSpectrumView android:id="@id/spectrum_view" android:layout_width="match_parent" android:layout_height="@dimen/hearing_assist_spectrum_view_height" android:layout_marginTop="@dimen/hearing_assist_spectrum_view_margin_top" android:layout_centerHorizontal="true" />
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+                <Button android:id="@id/bt_start_hearing_assist" android:layout_width="@dimen/hearing_assist_btn_width" android:layout_height="@dimen/hearing_assist_btn_height" android:layout_marginBottom="@dimen/hearing_assist_btn_margin_bottom" android:text="@string/hearing_assist_btn_start" android:layout_centerHorizontal="true" style="@style/Widget.Button.Warning" />
+                <Button android:id="@id/bt_stop_hearing_assist" android:layout_width="@dimen/hearing_assist_btn_width" android:layout_height="@dimen/hearing_assist_btn_height" android:layout_marginBottom="@dimen/hearing_assist_btn_margin_bottom" android:text="@string/hearing_assist_btn_stop" android:layout_centerHorizontal="true" style="@style/Widget.Button.Warning" />
+                <Button android:id="@id/hearing_assist_select_device_btn" android:layout_width="@dimen/hearing_assist_btn_width" android:layout_height="@dimen/hearing_assist_btn_height" android:layout_marginBottom="@dimen/hearing_assist_btn_margin_bottom" android:text="@string/hearing_assist_btn_headset_choice" android:onClick="onSelectClick" style="@style/Widget.Button.Warning" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </miuix.core.widget.NestedScrollView>
+</miuix.springback.view.SpringBackLayout>

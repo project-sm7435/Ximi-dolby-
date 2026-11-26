@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/sound_transmission_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.preference.TextPreference android:title="@string/sound_transmission_device" android:key="sound_transmission_switch_device">
+        <intent android:action="android.settings.BLUETOOTH_SETTINGS" />
+        <extra android:name="from" android:value="Wireless transmission" />
+    </miuix.preference.TextPreference>
+    <miuix.preference.DropDownPreference android:entries="@array/switch_sound_effect" android:title="@string/sound_transmission_scenes" android:key="sound_transmission_switch_scenes" android:entryValues="@array/sound_effect_values" />
+    <com.miui.misound.transaudioient.view.MiuiSeekBarPreference android:icon="@drawable/ic_seekbar_icon" android:persistent="false" android:title="@string/transmission_volume_option_title" android:key="sound_transmission_volume" />
+</androidx.preference.PreferenceScreen>

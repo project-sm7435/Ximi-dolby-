@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="custom_sound_note_padding_start">50.0dp</dimen>
+    <dimen name="miui_volume_hearing_button_width">120.0dp</dimen>
+    <dimen name="sound_id_music_ViewPager2_layout_marginTop">28.0dp</dimen>
+    <dimen name="sound_id_music_bottom_half_layout_marginTop">50.0dp</dimen>
+    <dimen name="sound_id_music_bottom_relative_marginTop">180.0dp</dimen>
+    <dimen name="sound_id_music_bottom_relative_paddingTop">260.0dp</dimen>
+    <dimen name="sound_id_music_play_a_layout_height">240.0dp</dimen>
+    <dimen name="sound_id_music_play_b_layout_height">240.0dp</dimen>
+    <dimen name="sound_id_music_play_b_layout_marginEnd">20.0dp</dimen>
+    <dimen name="sound_id_music_play_b_layout_marginStart">8.0dp</dimen>
+    <dimen name="sound_id_music_play_b_layout_width">181.0dp</dimen>
+    <dimen name="sound_id_music_test_bg_height">560.0dp</dimen>
+    <dimen name="sound_id_music_test_exit_marginTop">54.399994dp</dimen>
+    <dimen name="sound_id_test_selection_height">73.0dp</dimen>
+    <dimen name="sound_id_test_selection_width">450.0dp</dimen>
+    <dimen name="view_margin_horizontal">14.0dp</dimen>
+</resources>

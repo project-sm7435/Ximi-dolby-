@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/hearing_assist_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.miui.misound.mihearingassist.view.HearingTextPreference android:title="@string/hearing_assist_bluetooth_headset" android:key="hearing_assist_switch_device">
+        <intent android:action="android.settings.BLUETOOTH_SETTINGS" />
+        <extra android:name="from" android:value="Transmission" />
+    </com.miui.misound.mihearingassist.view.HearingTextPreference>
+    <com.miui.misound.mihearingassist.view.HearingSeekBarPreference android:icon="@drawable/ic_seekbar_icon" android:persistent="false" android:title="@string/hearing_assist_volume" android:key="hearing_assist_volume" />
+</androidx.preference.PreferenceScreen>

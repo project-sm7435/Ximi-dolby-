@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="@dimen/miuix_preference_item_padding_start"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.recyclerview.widget.RecyclerView android:id="@id/recycler_view_sound_id_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/btn_add_sound_id_effect" />
+    <Button android:textSize="@dimen/sound_id_confirm_button_text_size" android:id="@id/btn_add_sound_id_effect" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="@dimen/sound_id_confirm_button_margin_bottom" android:minHeight="@dimen/sound_id_confirm_button_height" android:text="@string/sound_id_add_effect" android:layout_alignParentBottom="true" android:onClick="onClick" android:layout_marginHorizontal="29.0dp" style="@style/Widget.Button.Warning" />
+</RelativeLayout>

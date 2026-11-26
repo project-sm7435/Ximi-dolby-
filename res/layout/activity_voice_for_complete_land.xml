@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/voice_img" android:layout_width="132.0dp" android:layout_height="132.0dp" android:layout_marginTop="45.0dp" android:src="@drawable/voice_img" />
+        <TextView android:textSize="13.0sp" android:textColor="#8c93b0" android:gravity="top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" android:layout_marginBottom="12.0dp" android:text="@string/voice_print_name_change" android:layout_marginStart="81.47dp" />
+        <miuix.androidbasewidget.widget.EditText android:gravity="start|center" android:id="@id/edit_voice" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="54.0dp" android:scrollHorizontally="true" android:capitalize="none" android:autoText="false" android:inputType="text" android:textAlignment="viewStart" android:paddingStart="10.0dp" android:layout_marginHorizontal="73.0dp" />
+    </LinearLayout>
+    <Button android:textColor="#f30018" android:id="@id/remove_voice" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="28.0dp" android:text="@string/voice_print_delete" android:onClick="onClick" android:layout_marginHorizontal="73.0dp" app:layout_constraintBottom_toBottomOf="parent" style="@style/Miuix.AppCompat.TextAppearance.Widget.ActionMode.Button" />
+</androidx.constraintlayout.widget.ConstraintLayout>

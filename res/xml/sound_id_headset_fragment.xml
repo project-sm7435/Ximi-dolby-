@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.preference.TextPreference android:title="@string/sound_id_headset_status" android:key="pref_headset_status" />
+    <miuix.preference.TextPreference android:title="@string/ear_canal_scan_function_description" android:key="pref_ear_canal_scan" android:summary="@string/ear_canal_scan_function_name" />
+    <miuix.preference.TextPreference android:title="@string/music_customized_sound_title" android:key="pref_sound_custom_sound" android:summary="@string/music_customized_sound_summary" />
+    <miuix.preference.TextPreference android:title="@string/sound_id_function_name" android:key="pref_personal_sound_id" android:summary="@string/sound_id_function_description" />
+</PreferenceScreen>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="clean_speaker_countdown_sec">
+        <item quantity="one">%1$d sek.</item>
+        <item quantity="few">%1$d sek.</item>
+        <item quantity="many">%1$d sek.</item>
+        <item quantity="other">%1$d sek.</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Po 1 valandos</item>
+        <item quantity="few">Po 1 valandos</item>
+        <item quantity="many">Po 1 valandos</item>
+        <item quantity="other">Po 1 valandos</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Po pusvalandžio</item>
+        <item quantity="few">Po pusvalandžio</item>
+        <item quantity="many">Po pusvalandžio</item>
+        <item quantity="other">Po pusvalandžio</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Dabar</item>
+        <item quantity="few">Dabar</item>
+        <item quantity="many">Dabar</item>
+        <item quantity="other">Dabar</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">po 1 minutės</item>
+        <item quantity="few">po %d minučių</item>
+        <item quantity="many">po %d minučių</item>
+        <item quantity="other">po %d minučių</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">Pasirinktas %d elementas</item>
+        <item quantity="few">Pasirinkti %d elementai</item>
+        <item quantity="many">Pasirinkti %d elementai</item>
+        <item quantity="other">Pasirinkta %d elementų</item>
+    </plurals>
+    <plurals name="rename_error_longer_effect_name">
+        <item quantity="one">Čia galite įvesti iki %d simbolio</item>
+        <item quantity="few">Čia galite įvesti iki %d simbolių</item>
+        <item quantity="many">Čia galite įvesti iki %d simbolių</item>
+        <item quantity="other">Čia galite įvesti iki %d simbolių</item>
+    </plurals>
+</resources>

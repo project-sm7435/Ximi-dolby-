@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/music_headset_mode_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.preference.CheckBoxPreference android:title="@string/music_open_customized_sound_title" android:key="open_customized_sound" android:summary="@string/music_open_customized_sound_summary" android:defaultValue="false" />
+    <miuix.preference.PreferenceCategory android:title="@string/music_sound_sample" android:key="sound_example_category">
+        <com.miui.misound.view.RadioButtonCanClickPreference android:persistent="false" android:title="@string/music_below_thirty_years" android:key="below_thirty_years" android:defaultValue="false" />
+        <com.miui.misound.view.RadioButtonCanClickPreference android:persistent="false" android:title="@string/music_thirty_to_sixty_years" android:key="thirty_to_sixty_years" android:defaultValue="false" />
+        <com.miui.misound.view.RadioButtonCanClickPreference android:persistent="false" android:title="@string/music_upper_sixty_years" android:key="upper_sixty_years" android:defaultValue="false" />
+    </miuix.preference.PreferenceCategory>
+</PreferenceScreen>

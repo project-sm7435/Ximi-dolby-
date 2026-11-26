@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="62.319977dp" android:paddingStart="29.089996dp" android:paddingEnd="29.089996dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:miui="http://schemas.android.com/apk/res/miui">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.179993dp" android:layout_marginBottom="18.909973dp">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <ImageView android:background="@drawable/ic_seekbar_icon" android:layout_width="23.269989dp" android:layout_height="23.269989dp" />
+            <TextView android:textAppearance="@style/Miuix.AppCompat.TextAppearance.PreferenceList" android:textSize="18.179993sp" android:ellipsize="marquee" android:id="@android:id/title" android:fadingEdge="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hearing_assist_volume" android:singleLine="true" android:fontFamily="mipro-medium" android:paddingStart="11.639984dp" />
+        </LinearLayout>
+        <miuix.androidbasewidget.widget.SeekBar android:id="@id/ha_seekbar_volume" android:layout_width="match_parent" android:layout_height="wrap_content" foregroundPrimaryColor="#0d84ff" foregroundPrimaryDisableColor="#d9d9d9" />
+    </LinearLayout>
+</LinearLayout>

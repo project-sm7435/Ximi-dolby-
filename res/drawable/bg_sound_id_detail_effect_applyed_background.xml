@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="38.0dp" android:topLeftRadius="38.0dp" android:topRightRadius="38.0dp" android:bottomLeftRadius="38.0dp" android:bottomRightRadius="38.0dp" />
+    <solid android:color="@color/sound_id_applyed_button_background" />
+</shape>

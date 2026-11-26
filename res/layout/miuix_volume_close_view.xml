@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:miuix="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <miuix.miuixbasewidget.widget.FloatingActionButton android:orientation="vertical" android:id="@id/miui_volume_close_button" android:focusable="true" android:layout_width="@dimen/miui_volume_float_button_size" android:layout_height="@dimen/miui_volume_float_button_size" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:src="@drawable/ic_miui_volume_close" android:scaleType="center" android:layout_marginStart="@dimen/miui_volume_float_button_margin" android:layout_marginEnd="12.0dp" miuix:fabColor="#3d84ff" miuix:fabShadowEnabled="false" />
+    </LinearLayout>
+</FrameLayout>

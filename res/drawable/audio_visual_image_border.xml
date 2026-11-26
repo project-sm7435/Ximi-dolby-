@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="14.0dp" />
+    <stroke android:width="2.9099731dp" android:color="#3482ff" />
+    <padding android:left="7.269989dp" android:top="7.269989dp" android:right="7.269989dp" android:bottom="7.269989dp" />
+</shape>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sound_id_music_bottom_tv_last_page_layout_marginBottom">0.0dp</dimen>
+    <dimen name="sound_id_music_play_a_layout_width">182.18dp</dimen>
+    <dimen name="sound_id_music_play_b_layout_marginEnd">8.0dp</dimen>
+    <dimen name="sound_id_music_play_b_layout_marginStart">20.0dp</dimen>
+    <dimen name="sound_id_music_play_b_layout_width">182.18dp</dimen>
+    <dimen name="sound_id_music_test_bg_height">442.0dp</dimen>
+    <dimen name="sound_id_music_tv_progress_of_effect_test_height">27.0dp</dimen>
+    <dimen name="sound_id_music_tv_progress_of_effect_test_textSize">20.0dp</dimen>
+    <dimen name="sound_id_music_tv_test_note_textSize">15.0sp</dimen>
+    <dimen name="sound_id_test_selection_height">63.0dp</dimen>
+    <dimen name="sound_id_test_selection_width">379.0dp</dimen>
+    <dimen name="view_margin_horizontal">14.0dp</dimen>
+</resources>

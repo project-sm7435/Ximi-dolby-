@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_headset_img" android:layout_width="match_parent" android:layout_height="239.0dp" app:layout_constraintTop_toTopOf="parent" />
+        <fragment android:id="@id/fag_sound_id_main" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/iv_headset_img" class="com.miui.misound.soundid.HeadsetSoundIdActivity$HeadsetSoundIdFragment" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</ScrollView>

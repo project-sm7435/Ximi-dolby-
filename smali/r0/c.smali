@@ -1,0 +1,150 @@
+.class public Lr0/c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lr0/f;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lmiuix/appcompat/app/u$a;)Z
+    .locals 6
+
+    iget p0, p1, Lmiuix/appcompat/app/u$a;->a:I
+
+    const/4 v0, 0x0
+
+    if-gtz p0, :cond_0
+
+    return v0
+
+    :cond_0
+    iget p0, p1, Lmiuix/appcompat/app/u$a;->c:I
+
+    const/4 v1, 0x1
+
+    invoke-static {p0, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result p0
+
+    iget v2, p1, Lmiuix/appcompat/app/u$a;->b:I
+
+    iget v3, p1, Lmiuix/appcompat/app/u$a;->a:I
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    mul-float/2addr v2, v3
+
+    int-to-float p0, p0
+
+    div-float/2addr v2, p0
+
+    iget v4, p1, Lmiuix/appcompat/app/u$a;->d:I
+
+    int-to-float v4, v4
+
+    mul-float/2addr v4, v3
+
+    div-float/2addr v4, p0
+
+    iget-boolean p0, p1, Lmiuix/appcompat/app/u$a;->e:Z
+
+    if-eqz p0, :cond_1
+
+    iget v3, p1, Lmiuix/appcompat/app/u$a;->f:I
+
+    const/4 v5, 0x2
+
+    if-ne v3, v5, :cond_1
+
+    move v3, v1
+
+    goto :goto_0
+
+    :cond_1
+    move v3, v0
+
+    :goto_0
+    iget-boolean v5, p1, Lmiuix/appcompat/app/u$a;->j:Z
+
+    if-nez v5, :cond_3
+
+    if-nez p0, :cond_2
+
+    iget p0, p1, Lmiuix/appcompat/app/u$a;->h:I
+
+    const/16 v5, 0x1e0
+
+    if-gt p0, v5, :cond_3
+
+    :cond_2
+    iget p0, p1, Lmiuix/appcompat/app/u$a;->g:I
+
+    const/4 v5, 0x3
+
+    if-lt p0, v5, :cond_3
+
+    move p0, v1
+
+    goto :goto_1
+
+    :cond_3
+    move p0, v0
+
+    :goto_1
+    iget-boolean p1, p1, Lmiuix/appcompat/app/u$a;->i:Z
+
+    if-eqz p1, :cond_4
+
+    const v5, 0x3e99999a    # 0.3f
+
+    goto :goto_2
+
+    :cond_4
+    const v5, 0x3ecccccd    # 0.4f
+
+    :goto_2
+    if-eqz p1, :cond_5
+
+    const p1, 0x3eb33333    # 0.35f
+
+    goto :goto_3
+
+    :cond_5
+    const p1, 0x3ee66666    # 0.45f
+
+    :goto_3
+    cmpl-float v2, v2, v5
+
+    if-gez v2, :cond_6
+
+    cmpl-float p1, v4, p1
+
+    if-gez p1, :cond_6
+
+    if-nez p0, :cond_6
+
+    if-eqz v3, :cond_7
+
+    :cond_6
+    move v0, v1
+
+    :cond_7
+    return v0
+.end method

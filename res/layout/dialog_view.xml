@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:theme="@style/Theme.DayNight.Settings" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:layout_width="@dimen/wireless_transmission_bluetooth_icon_size" android:layout_height="@dimen/wireless_transmission_bluetooth_icon_size" android:src="@drawable/ic_bluetooth_connect" />
+    <TextView android:textSize="17.5dp" android:textStyle="bold" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/sound_transmission_dialog_title" />
+    <TextView android:textSize="14.299988dp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sound_transmission_dialog_message" />
+    <TextView android:textSize="16.699982dp" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.5dp" android:text="@string/sound_transmission_prompt" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="eq_first_seekbar_padding_left">56.369995dp</dimen>
+    <dimen name="eq_seekbar_padding_vertical">10.899994dp</dimen>
+</resources>

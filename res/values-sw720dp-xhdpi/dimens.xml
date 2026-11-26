@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="music_grid_preference_padding_horizon">40.0dp</dimen>
+</resources>

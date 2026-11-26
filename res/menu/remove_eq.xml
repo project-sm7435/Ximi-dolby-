@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:textColor="@color/white_color_r" android:id="@id/item_eq_remove" android:background="@color/black_color_r" android:title="@string/eq_delete" />
+</menu>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="@dimen/miuix_preference_item_padding_start"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Button android:id="@id/button_start_test" android:padding="@dimen/gridview_padding_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="@dimen/button_margin_bottom" android:text="@string/start_test_sound" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/button_margin_left_right" android:layout_marginEnd="@dimen/button_margin_left_right" style="@style/Widget.Button.Warning" />
+    <miuix.springback.view.SpringBackLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/button_start_test" app:scrollableView="@id/sbl_scroll_customize">
+        <miuix.core.widget.NestedScrollView android:id="@id/sbl_scroll_customize" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:background="@color/background_color" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingEnd="15.0dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="50.0dp" />
+                    <TextView android:textSize="@dimen/start_test_tip_size" android:textColor="@color/black_color_r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/first_note" android:drawableLeft="@drawable/circle_gray_shape" android:drawablePadding="16.699982dp" android:drawableStart="@drawable/circle_gray_shape" />
+                    <TextView android:textSize="@dimen/start_test_tip_size" android:textColor="@color/black_color_r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="41.799988dp" android:text="@string/second_note" android:drawableLeft="@drawable/circle_gray_shape" android:drawablePadding="16.699982dp" android:drawableStart="@drawable/circle_gray_shape" />
+                    <TextView android:textSize="@dimen/start_test_tip_size" android:textColor="@color/black_color_r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="41.799988dp" android:text="@string/third_note" android:drawableLeft="@drawable/circle_gray_shape" android:drawablePadding="16.699982dp" android:drawableStart="@drawable/circle_gray_shape" />
+                    <TextView android:textSize="@dimen/start_test_tip_size" android:textColor="@color/black_color_r" android:id="@id/tv_note_four" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="41.799988dp" android:text="@string/four_note" android:drawableLeft="@drawable/circle_gray_shape" android:drawablePadding="16.699982dp" android:drawableStart="@drawable/circle_gray_shape" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="50.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </miuix.core.widget.NestedScrollView>
+    </miuix.springback.view.SpringBackLayout>
+</RelativeLayout>

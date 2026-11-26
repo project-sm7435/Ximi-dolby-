@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="com.miui.misound" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <permission android:label="Allow start HearingProtectionService" android:name="com.miui.permission.HEAR_PROTECT_SERVICE" android:protectionLevel="signature|privileged"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <permission android:label="Allow start ChildHearingProtectionService" android:name="com.miui.permission.CHILD_PROTECT_SERVICE" android:protectionLevel="signature|privileged"/>
+    <uses-permission android:name="android.btorwired.headset.for.soundid.ACTIVE_DEVICE_CHANGED"/>
+    <uses-permission android:name="android.permission.BROADCAST_STICKY"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_ROUTING"/>
+    <uses-permission android:name="android.permission.INTERNAL_SYSTEM_WINDOW"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.SET_ACTIVITY_WATCHER"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.STATUS_BAR"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.MANAGE_ACTIVITY_STACKS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="com.mi.health.debug.permission.DEFAULT_READ_DATA"/>
+    <uses-permission android:name="com.mi.health.debug.permission.DEFAULT_WRITE_DATA"/>
+    <uses-permission android:name="com.mi.health.permission.DEFAULT_READ_DATA"/>
+    <uses-permission android:name="com.mi.health.permission.DEFAULT_WRITE_DATA"/>
+    <uses-permission android:name="com.miui.securityadd.permission.KID_MODE_ACCESS"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND"/>
+    <uses-permission android:name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
+    <uses-permission android:name="android.permission.REAL_GET_TASKS"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="com.xiaomi.mihomemanager.permission.receiveBroadcast"/>
+    <permission android:name="com.xiaomi.permission.AUDOO_ROUTE_CHOOSER" android:protectionLevel="normal"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <queries>
+        <intent>
+            <action android:name="android.media.browse.MediaBrowserService"/>
+        </intent>
+    </queries>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="com.miui.misound.MiSoundApplication" android:supportsRtl="true" android:theme="@style/Theme.DayNight.Settings">
+        <property android:name="android.view.PROPERTY_MIUI_LARGE_FONT_ENABLED" android:value="true"/>
+        <uses-library android:name="com.miui.core" android:required="false"/>
+        <meta-data android:name="audio.supportVPNR" android:value="1"/>
+        <meta-data android:name="notch.config" android:value="portrait | landscape"/>
+        <meta-data android:name="com.hyperos.AI_ACTION_DESCRIPTION" android:resource="@raw/misound_action_ddf"/>
+        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.miui.misound.voiceprintrecording.VoiceprintDialogActivity" android:screenOrientation="behind" android:theme="@style/Theme.DayNight.Translucent"/>
+        <activity android:exported="true" android:label="@string/voice_print_pref_name" android:launchMode="singleTop" android:name="com.miui.misound.voiceprintrecording.VoiceprintManageActivity" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix"/>
+        <activity android:configChanges="orientation|screenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.miui.misound.voiceprintrecording.RecordingVoiceActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.VOICE_PRINT_RECORDING_FOR_ADD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.miui.misound.voiceprintrecording.VoiceCompleteActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.VOICE_PRINT_COMPLETED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="required_permissions" android:value="@string/required_permissions"/>
+        <meta-data android:name="miui.screenInnerOrientation" android:value="unspecified"/>
+        <meta-data android:name="miui.supportDisabled" android:value="true"/>
+        <meta-data android:name="isChildHearingProtectionSupported" android:value="true"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:label="@string/music_headset_settings" android:launchMode="singleTop" android:name="com.miui.misound.HeadsetSettingsActivity" android:resizeableActivity="true" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="miui.intent.action.HEADSET_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.MONKEY"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <receiver android:exported="true" android:name="com.miui.misound.receiver.ResetEffectReceiver">
+            <intent-filter>
+                <action android:name="com.xiaomi.mihomemanager.resetAppDataOrSetting"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:enabled="true" android:exported="true" android:name="com.miui.misound.soundid.receiver.BTChangeStaticBroadCastReceiver">
+            <intent-filter>
+                <action android:name="android.bluetooth.headset.profile.action.ACTIVE_DEVICE_CHANGED"/>
+                <action android:name="android.bluetooth.adapter.action.STATE_CHANGED"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:foregroundServiceType="specialUse" android:name="com.miui.misound.soundid.UpdateSoundIdService">
+            <intent-filter>
+                <action android:name="com.miui.misound.soundid.UpdateSoundIdService"/>
+            </intent-filter>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="@string/explanation_for_special_use"/>
+        </service>
+        <service android:enabled="true" android:exported="true" android:foregroundServiceType="specialUse" android:name="com.miui.misound.hearingprotection.HearingProtectionService" android:permission="com.miui.permission.HEAR_PROTECT_SERVICE">
+            <intent-filter>
+                <action android:name="com.miui.misound.hearingprotection.notification"/>
+                <action android:name="com.miui.misound.hearingprotection.MonitorNoise"/>
+                <action android:name="com.miui.misound.write.data"/>
+            </intent-filter>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="@string/explanation_for_special_use"/>
+        </service>
+        <service android:enabled="true" android:exported="true" android:foregroundServiceType="specialUse" android:name="com.miui.misound.hearingprotection.ChildHearingProtectionService" android:permission="com.miui.permission.CHILD_PROTECT_SERVICE">
+            <intent-filter>
+                <action android:name="com.miui.misound.hearingprotection.notification"/>
+                <action android:name="com.miui.misound.hearingprotection.MonitorNoise"/>
+                <action android:name="com.miui.misound.write.data"/>
+            </intent-filter>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="@string/explanation_for_special_use"/>
+        </service>
+        <activity android:exported="true" android:label="@string/music_headset_select_settings" android:name="com.miui.misound.HeadsetTypeSelectionActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.HEADSET_SELECTION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:label="@string/music_headset_audio_visual" android:name="com.miui.misound.AudioVisualPreviewActivity" android:screenOrientation="landscape" android:theme="@style/Theme.Settings.Dark.Miuix"/>
+        <activity android:exported="true" android:label="@string/music_headset_mode_settings" android:name="com.miui.misound.HeadsetModeSettingsActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.HEADSET_MODE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:label="@string/music_headset_calibrate" android:launchMode="singleTop" android:name="com.miui.misound.HeadsetCalibrateActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.HEADSET_CALIBRATE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:enabled="@bool/is_dirac_supported" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.miui.misound.DiracEqualizer" android:screenOrientation="behind" android:theme="@style/TranslucentTheme">
+            <intent-filter>
+                <action android:name="com.miui.misound.DIRAC_EQUALIZER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/sound_id_pref_name" android:launchMode="singleTask" android:name="com.miui.misound.soundid.HeadsetSoundIdActivity" android:screenOrientation="behind" android:taskAffinity=".HeadsetSettingsActivity" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.SOUND_ID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:label="@string/sound_id_function_name" android:launchMode="singleTask" android:name="com.miui.misound.soundid.PersonalSoundIdListActivity" android:screenOrientation="behind" android:taskAffinity=".HeadsetSettingsActivity" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.PERSONAL_SOUND_ID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:label="@string/sound_id_function_name" android:launchMode="singleTop" android:name="com.miui.misound.soundid.SelectMusicForSoundIdActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.SELECT_MUSIC_FOR_SOUNDID_ADD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.miui.misound.soundid.SoundIdEffectTestActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.SOUND_ID_EFFECT_TEST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.miui.misound.soundid.SoundEffectDetailActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.SOUND_ID_COMPLETED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.miui.misound.soundid.EarCanalScanActivity" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.EAR_CANAL_SCAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="false" android:label="@string/ear_canal_scan_function_description" android:launchMode="singleTop" android:name="com.miui.misound.soundid.EarCanalCompleteActivity" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="com.miui.misound.EAR_CANAL_COMPLETE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:excludeFromRecents="true" android:exported="true" android:label="@string/music_customized_sound_title" android:launchMode="singleTask" android:name="com.miui.misound.CustomizedSoundActivity" android:screenOrientation="behind" android:taskAffinity=".HeadsetSettingsActivity" android:theme="@style/Theme.Ration.Button.CanClick" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.miui.misound.Customer_Sound"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:label="@string/sound_test_title" android:launchMode="singleTop" android:name="com.miui.misound.PersonalizeSoundActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation" android:label="@string/sound_test_title" android:launchMode="singleTop" android:name="com.miui.misound.PersonalizeListenSoundActivity" android:screenOrientation="behind"/>
+        <activity android:label="@string/add_sound" android:launchMode="singleTop" android:name="com.miui.misound.StartTestSoundTipActivity" android:screenOrientation="behind"/>
+        <provider android:authorities="com.miui.misound.MisoundSettingsSearchProvider" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.miui.misound.MisoundSettingsSearchProvider" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.SETTINGS_SEARCH_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <service android:exported="true" android:foregroundServiceType="specialUse" android:name="com.miui.misound.playervolume.VolumeUIService">
+            <intent-filter>
+                <action android:name="com.miui.misound.playervolume.VolumeUIService"/>
+            </intent-filter>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="@string/explanation_for_special_use"/>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/sound_assist_title" android:launchMode="singleTop" android:name="com.miui.misound.playervolume.SoundAssistActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.SOUND_ASSIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:exported="true" android:label="@string/sound_transmission_title" android:launchMode="singleTask" android:name="com.miui.misound.transaudioient.WirelessTransmissionActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.SOUND_TRANSMISSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:finishOnCloseSystemDialogs="true" android:launchMode="singleTask" android:name="com.miui.misound.mihearingassist.TransmissionExitConfirmActivity" android:theme="@style/Theme.Dialog.Alert">
+            <intent-filter>
+                <action android:name="miui.intent.action.TransmissionExitConfirmActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:exported="true" android:label="@string/hearing_assist_title" android:launchMode="singleTask" android:name="com.miui.misound.mihearingassist.MiHearingAssistActivity" android:screenOrientation="portrait" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.MI_HEARING_ASSIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <service android:enabled="true" android:exported="true" android:foregroundServiceType="microphone" android:name="com.miui.misound.mihearingassist.HearingAssistService" android:stopWithTask="true">
+            <intent-filter>
+                <action android:name="com.miui.misound.mihearingassist.HearingAssistService"/>
+            </intent-filter>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.miui.misound.AudioRouterChooserActivity" android:permission="com.xiaomi.permission.AUDOO_ROUTE_CHOOSER" android:theme="@style/Transparent">
+            <meta-data android:name="switchanimationtype" android:value="true"/>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/dolby_dax_geq_title" android:name="com.miui.misound.dolby.DolbyEqActivity" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix">
+            <intent-filter>
+                <action android:name="miui.intent.action.DOLBY_GEQ_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.miui.misound.AppVolumeProvider" android:exported="true" android:multiprocess="false" android:name="com.miui.misound.database.AppVolumeProvider"/>
+        <provider android:authorities="com.miui.misound.provider" android:exported="true" android:name="com.miui.misound.provider.ActionProvider" android:process=":actionprovider">
+            <meta-data android:name="com.hyperos.AI_ACTION_PROPERTY" android:resource="@xml/misound_actions"/>
+        </provider>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:label="@string/clean_speaker_title" android:launchMode="singleTop" android:name="com.miui.misound.cleanspeaker.CleanSpeakerActivity" android:resizeableActivity="true" android:screenOrientation="behind" android:theme="@style/Theme.Settings.Miuix.Gray"/>
+        <meta-data android:name="miuixpreference" android:value="3.1"/>
+        <meta-data android:name="os_private_label" android:value="PRIVATE_OS030"/>
+        <meta-data android:name="appcompat" android:value="3.1"/>
+        <meta-data android:name="miuixbasewidget" android:value="1.0"/>
+        <meta-data android:name="flexible" android:value="1.0"/>
+        <meta-data android:name="visualcheck" android:value="1.0"/>
+        <meta-data android:name="miuixstretchablewidget" android:value="1.0"/>
+        <meta-data android:name="pickerwidget" android:value="1.0"/>
+        <meta-data android:name="viewpager2" android:value="2.0"/>
+        <meta-data android:name="recyclerview" android:value="2.0"/>
+        <meta-data android:name="popupwidget" android:value="1.0"/>
+        <meta-data android:name="androidbasewidget" android:value="1.0"/>
+        <meta-data android:name="slidingwidget" android:value="1.0"/>
+        <meta-data android:name="springback" android:value="3.1"/>
+        <meta-data android:name="nest" android:value="2.0"/>
+        <meta-data android:name="dynamicoverscroller" android:value="2.0"/>
+        <meta-data android:name="recyclerview_animator" android:value="2.0"/>
+        <meta-data android:name="recyclerview_card" android:value="1.0"/>
+        <meta-data android:name="cardview" android:value="1.0"/>
+        <meta-data android:name="folme" android:value="2.0"/>
+        <meta-data android:name="smooth" android:value="1.0"/>
+        <meta-data android:name="devicebaseinfo" android:value="1.0"/>
+        <meta-data android:name="graphics" android:value="2.0"/>
+        <meta-data android:name="haptic" android:value="1.0"/>
+        <meta-data android:name="core" android:value="2.0"/>
+        <meta-data android:name="viewpager" android:value="2.0"/>
+        <meta-data android:name="theme" android:value="1.0"/>
+        <meta-data android:name="spring" android:value="1.0"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <meta-data android:name="animation" android:value="1.0"/>
+    </application>
+</manifest>

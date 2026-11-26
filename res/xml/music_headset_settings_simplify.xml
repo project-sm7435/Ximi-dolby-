@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/music_headset_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.preference.DropDownPreference android:persistent="false" android:title="@string/effect_selection" android:key="effect_selection" />
+    <miuix.preference.PreferenceCategory android:title="@string/misound_effect_setting" android:key="audio_effect_optimize">
+        <Preference android:title="@string/music_customized_sound_title" android:key="customized_sound" android:summary="@string/music_customized_sound_summary">
+            <intent android:action="com.miui.misound.Customer_Sound" />
+        </Preference>
+        <Preference android:title="@string/sound_id_pref_name" android:key="sound_id" android:summary="@string/sound_id_pref_description" />
+        <miuix.preference.TextPreference android:title="@string/dolby_dax_geq_title" android:key="dax_gep_entrance">
+            <intent android:targetPackage="com.miui.misound" android:targetClass="com.miui.misound.dolby.DolbyEqActivity" />
+        </miuix.preference.TextPreference>
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/effect_virtual_surround" android:key="effect_3d_surround_switch" android:summary="@string/effect_virtual_surround_summary" android:defaultValue="false" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/spatial_audio" android:key="spatial_audio_switch" android:summary="@string/spatial_audio_summary_spk" android:defaultValue="false" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/distance_perception" android:key="distance_perception_switch" android:summary="@string/distance_perception_summary" android:defaultValue="true" />
+    </miuix.preference.PreferenceCategory>
+    <miuix.preference.PreferenceCategory android:title="@string/music_headset_control_setting" android:key="headset_control_setting">
+        <miuix.preference.TextPreference android:title="@string/music_headset_mode_settings" android:key="headset_mode" android:hyphenationFrequency="fullFast">
+            <intent android:targetPackage="com.miui.misound" android:targetClass="com.miui.misound.HeadsetModeSettingsActivity" />
+        </miuix.preference.TextPreference>
+        <Preference android:title="@string/music_headset_calibrate" android:key="calibrate" />
+    </miuix.preference.PreferenceCategory>
+</PreferenceScreen>

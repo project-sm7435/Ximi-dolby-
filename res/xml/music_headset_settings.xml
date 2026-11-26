@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/music_headset_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.preference.DropDownPreference android:persistent="false" android:title="@string/effect_selection" android:key="effect_selection" />
+    <miuix.preference.PreferenceCategory android:title="@string/music_headset_effect_settings" android:key="audio_effect_optimize">
+        <Preference android:title="@string/music_title_dolby_control" android:key="dolby_settings" android:summary="@string/music_dolby_mode_off" />
+        <miuix.preference.CheckBoxPreference android:title="@string/speaker_scenario_resume" android:key="speaker_scenario_resume" android:defaultValue="false" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/music_hifi_title" android:key="hifi_enable" android:summary="@string/music_hifi_summary" android:defaultValue="true" />
+        <miuix.preference.TextPreference android:title="@string/sound_id_pref_name" android:key="sound_id" android:summary="@string/sound_id_pref_description">
+            <intent android:action="com.miui.misound.SOUND_ID" />
+        </miuix.preference.TextPreference>
+        <Preference android:title="@string/music_customized_sound_title" android:key="customized_sound" android:summary="@string/music_customized_sound_summary">
+            <intent android:action="com.miui.misound.Customer_Sound" />
+        </Preference>
+        <miuix.preference.TextPreference android:title="@string/dolby_dax_geq_title" android:key="dax_gep_entrance">
+            <intent android:targetPackage="com.miui.misound" android:targetClass="com.miui.misound.dolby.DolbyEqActivity" />
+        </miuix.preference.TextPreference>
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/effect_virtual_surround" android:key="effect_3d_surround_switch" android:summary="@string/effect_virtual_surround_summary" android:defaultValue="false" />
+        <miuix.preference.CheckBoxPreference android:persistent="false" android:title="@string/spatial_audio" android:key="spatial_audio_switch" android:summary="@string/spatial_audio_summary" android:defaultValue="false" />
+    </miuix.preference.PreferenceCategory>
+    <miuix.preference.PreferenceCategory android:title="@string/music_headset_effect_settings" android:key="effect_setting">
+        <miuix.preference.DropDownPreference android:persistent="false" android:entries="@array/scenario_selector_titles" android:title="@string/music_headset_scenario_select" android:key="scenario_selection" android:entryValues="@array/scenario_selector_values" />
+        <miuix.preference.CheckBoxPreference android:title="@string/music_headset_audio_visual" android:key="audio_visual_screen_lock_enable" android:summary="@string/music_headset_audio_visual_summary" android:defaultValue="false" />
+        <com.miui.misound.view.AudioVisualPreference android:title="@string/music_headset_audio_visual_style" android:key="audio_visual_style" android:summary="@string/music_headset_audio_visual_style_summary" />
+        <miuix.preference.CheckBoxPreference android:title="@string/music_audio_visual_wake_lock" android:key="key_audio_visual_wake_lock" android:summary="@string/music_audio_visual_wake_lock_summary" android:defaultValue="false" />
+    </miuix.preference.PreferenceCategory>
+    <miuix.preference.PreferenceCategory android:title="@string/music_headset_control_setting" android:key="headset_control_setting">
+        <miuix.preference.TextPreference android:title="@string/music_headset_mode_settings" android:key="headset_mode">
+            <intent android:targetPackage="com.miui.misound" android:targetClass="com.miui.misound.HeadsetModeSettingsActivity" />
+        </miuix.preference.TextPreference>
+        <Preference android:title="@string/music_headset_calibrate" android:key="calibrate" />
+    </miuix.preference.PreferenceCategory>
+</PreferenceScreen>

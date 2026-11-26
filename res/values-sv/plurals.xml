@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="clean_speaker_countdown_sec">
+        <item quantity="one">%1$d sek</item>
+        <item quantity="other">%1$d sek</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="one">Om 1 timme</item>
+        <item quantity="other">Om 1 timme</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="one">Om en halvtimma</item>
+        <item quantity="other">Om en halvtimma</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="one">Omedelbart</item>
+        <item quantity="other">Omedelbart</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="one">om 1 minut</item>
+        <item quantity="other">om %d minuter</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="one">%d objekt valt</item>
+        <item quantity="other">%d objekt valda</item>
+    </plurals>
+    <plurals name="rename_error_longer_effect_name">
+        <item quantity="one">Du kan ange upp till %d tecken här</item>
+        <item quantity="other">Du kan ange upp till %d tecken här</item>
+    </plurals>
+</resources>

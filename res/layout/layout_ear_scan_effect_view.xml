@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/v_ear_scan_effect_on_bg" android:background="@drawable/audio_visual_ear_scan_music_border" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/layout_effect_view" android:layout_alignBottom="@id/layout_effect_view" />
+    <ImageView android:id="@id/v_ear_scan_effect_touch_area" android:background="@drawable/bg_ear_scan_effect_change_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:layout_alignTop="@id/layout_effect_view" android:layout_alignBottom="@id/layout_effect_view" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_effect_view" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/v_ear_scan_effect_music_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ear_scan_effect_off_button_text" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/ear_scan_button_text_2_color" android:layout_gravity="top" android:id="@id/ear_scan_effect_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/ear_scan_effect_to_use" />
+            <com.miui.misound.soundid.view.PlayView android:layout_gravity="bottom" android:id="@id/v_ear_scan_effect_music_icon" android:layout_width="15.599976dp" android:layout_height="15.599976dp" android:layout_marginBottom="2.0dp" android:layout_marginStart="5.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<miuix.springback.view.SpringBackLayout android:layout_width="match_parent" android:layout_height="match_parent" app:scrollableView="@id/sbl_scroll_disconn"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.core.widget.NestedScrollView android:id="@id/sbl_scroll_disconn" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/wireless_transmission_image_height" android:layout_marginTop="@dimen/wireless_transmission_display_image_margin_top" android:src="@drawable/wireless_transmission_display" android:scaleType="centerCrop" />
+            <TextView android:textSize="@dimen/wireless_transmission_prompt_text_size" android:textColor="@color/transmission_image_text_color" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/wireless_transmission_prompt_text_margin_top" android:text="@string/sound_transmission_function_generalize" android:textAlignment="center" />
+            <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <Button android:layout_width="@dimen/wireless_transmission_select_device_btn_width" android:layout_height="@dimen/wireless_transmission_select_device_btn_height" android:layout_marginBottom="@dimen/transmission_btn_margin_bottom" android:text="@string/choose_bluetooth_device" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:onClick="onSelectClick" style="@style/Widget.Button.Warning" />
+            </RelativeLayout>
+        </LinearLayout>
+    </miuix.core.widget.NestedScrollView>
+</miuix.springback.view.SpringBackLayout>

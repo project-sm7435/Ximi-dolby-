@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.miui.misound.view.GeqViewLayout android:layout_width="match_parent" android:layout_height="@dimen/geq_wrap_height" android:layout_marginStart="@dimen/geq_wrap_margin_start" android:layout_marginEnd="@dimen/geq_wrap_margin_end" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.miui.misound.view.GeqView android:id="@id/geq_view" android:paddingTop="@dimen/geq_border_vertical_margin" android:paddingBottom="@dimen/geq_border_vertical_margin" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+    </com.miui.misound.view.GeqViewLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
